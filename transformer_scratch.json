@@ -1,0 +1,8 @@
+{
+  "token_macro_f1": 0.9372983531216581,
+  "token_micro_f1": 0.9471057884231537,
+  "test_loss": 0.16975930423481378,
+  "validation_macro_f1": 0.954241075812594,
+  "learning_rate": 0.001,
+  "training_seconds": 44.098023414611816
+}

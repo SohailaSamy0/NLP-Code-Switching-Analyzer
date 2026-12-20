@@ -1,0 +1,13 @@
+{
+    "language": {
+        "Arabic": 0,
+        "English": 1,
+        "Franco": 2,
+        "Other": 3
+    },
+    "sentiment": {
+        "Negative": 0,
+        "Neutral": 1,
+        "Positive": 2
+    }
+}

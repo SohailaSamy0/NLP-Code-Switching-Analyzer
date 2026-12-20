@@ -1,0 +1,19 @@
+{
+  "max_len": 21,
+  "pad_id": 0,
+  "unk_id": 1,
+  "ignore_label": -100,
+  "label_maps": {
+    "language": {
+      "Arabic": 0,
+      "English": 1,
+      "Franco": 2,
+      "Other": 3
+    },
+    "sentiment": {
+      "Negative": 0,
+      "Neutral": 1,
+      "Positive": 2
+    }
+  }
+}
